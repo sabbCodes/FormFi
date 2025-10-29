@@ -302,12 +302,12 @@ const Hero = ({ className = "" }: HeroType) => {
           src="/Background-Ellipse.svg"
         />
         <img
-          className="absolute top-[144.2px] left-[0px] w-[1604.5px] h-[1318.3px] object-contain"
+          className="absolute top-[144.2px] left-0 w-[1604.5px] h-[1318.3px] object-contain"
           alt=""
           src="/Background-Ellipse.svg"
         />
         <img
-          className="absolute top-[0px] left-[142.9px] w-[1318.3px] h-[1604.5px] object-contain"
+          className="absolute top-0 left-[142.9px] w-[1318.3px] h-[1604.5px] object-contain"
           alt=""
           src="/Background-Ellipse.svg"
         />
@@ -372,26 +372,26 @@ const Hero = ({ className = "" }: HeroType) => {
           src="/Background-Ellipse.svg"
         />
       </Box>
-      <Box className="flex flex-col items-center gap-[72px] max-w-full z-[1] shrink-0 mq800:gap-9 mq450:gap-[18px]">
-        <Box className="w-[1441px] flex items-start justify-center [row-gap:20px] max-w-full mq1350:h-auto mq1350:flex-wrap">
+      <Box className="flex flex-col items-center gap-[72px] max-w-full z-1 shrink-0 mq800:gap-9 mq450:gap-[18px]">
+        <Box className="w-[1441px] flex items-start justify-center gap-y-[20px] max-w-full mq1350:h-auto mq1350:flex-wrap">
           <Box className="h-[476px] w-[1062px] relative max-w-full mq800:h-auto mq800:min-h-[476px]">
-            <section className="absolute top-[0px] left-[386px] w-[676px] flex flex-col items-start justify-end !pt-[251.8px] !pb-[7.9px] !pl-0 !pr-0 box-border max-w-full">
+            <section className="absolute top-0 left-[386px] w-[676px] flex flex-col items-start justify-end pt-[251.8px] pb-[7.9px] pl-0 pr-0 box-border max-w-full">
               <Box className="flex items-start relative">
-                <Box className="!!m-[0 important] absolute top-[-242.3px] right-[-459.6px] flex items-start z-[1] shrink-0">
-                  <Box className="w-[563.1px] flex flex-col items-start !pt-[70.5px] !pb-[16.2px] !pl-[45px] !pr-[45px] box-border relative gap-[29.6px] max-w-full">
+                <Box className="absolute top-[-242.3px] right-[-459.6px] flex items-start z-1 shrink-0">
+                  <Box className="w-[563.1px] flex flex-col items-start pt-[70.5px] pb-[16.2px] pl-[45px] pr-[45px] box-border relative gap-[29.6px] max-w-full">
                     <img
-                      className="w-full h-full absolute !!m-[0 important] right-[0.4px] bottom-[0px]"
+                      className="w-full h-full absolute right-[0.4px] bottom-0"
                       alt=""
                       src="/Union.svg"
                     />
-                    <Box className="h-full !!m-[0 important] absolute w-full top-[0px] right-[0px] left-[0px] flex flex-col items-start z-[1]">
+                    <Box className="h-full absolute w-full top-0 right-0 left-0 flex flex-col items-start z-1">
                       <img
-                        className="w-[562.2px] h-[324.4px] absolute !!m-[0 important] right-[0.3px] bottom-[0px] object-contain z-[1]"
+                        className="w-[562.2px] h-[324.4px] absolute right-[0.3px] bottom-0 object-contain z-1"
                         alt=""
                         src="/Rectangle1.svg"
                       />
                       <img
-                        className="w-[102px] h-[24.4px] absolute !!m-[0 important] bottom-[25.9px] left-[144.1px] object-contain z-[3]"
+                        className="w-[102px] h-[24.4px] absolute bottom-[25.9px] left-[144.1px] object-contain z-3"
                         alt=""
                         src="/Vector.svg"
                       />
@@ -554,7 +554,7 @@ const Hero = ({ className = "" }: HeroType) => {
                 color: "#fff",
                 fontSize: "18",
                 background: "#1a73eb",
-                borderRadius: "0px 0px 0px 0px",
+                borderRadius: "8px",
                 "&:hover": { background: "#1a73eb" },
               }}
             >

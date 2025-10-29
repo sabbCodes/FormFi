@@ -26,8 +26,8 @@ const FrameComponent1 = ({ className = "" }: FrameComponent1Type) => {
             communityCardButton="Follow on X"
           />
           <CommunityCard
-            communityCardPadding="63px 73px 65px 74px"
             communityCardTitle="FormFi Discord"
+            communityCardButton="Join Discord"
           />
         </Box>
       </Box>

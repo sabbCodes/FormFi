@@ -8,7 +8,7 @@ export type HeroType = {
 const Hero = ({ className = "" }: HeroType) => {
   return (
     <main
-      className={`!mr-[-1px] flex items-start relative max-w-full text-center text-xl text-background-color font-['SF_Pro'] ${className}`}
+      className={`mr-px flex items-start relative max-w-full text-center text-xl text-background-color font-['SF_Pro'] ${className}`}
     >
       <Box className="h-[1265px] w-[1265px] absolute !!m-[0 important] bottom-[-443px] left-[-88px] opacity-[0.08] shrink-0">
         <img
@@ -397,7 +397,7 @@ const Hero = ({ className = "" }: HeroType) => {
                       />
                       <Box className="flex flex-col items-start relative">
                         <img
-                          className="w-[449.7px] h-[346.4px] absolute !!m-[0 important] right-[0.3px] bottom-[0px] object-contain"
+                          className="w-[449.7px] h-[346.4px] absolute !!m-[0 important] right-[0.3px] bottom-0 object-contain"
                           alt=""
                           src="/Rectangle.svg"
                         />
@@ -407,30 +407,30 @@ const Hero = ({ className = "" }: HeroType) => {
                           src="/Surface-Rect.svg"
                         />
                         <img
-                          className="w-[563.1px] h-[347px] relative z-[2]"
+                          className="w-[563.1px] h-[347px] relative z-2"
                           alt=""
                           src="/Vector2.svg"
                         />
                       </Box>
                     </Box>
                     <img
-                      className="w-[129.8px] h-[129.8px] relative object-contain z-[4]"
+                      className="w-[129.8px] h-[129.8px] relative object-contain z-4"
                       alt=""
                       src="/Round-cube@2x.png"
                     />
                     <img
-                      className="w-[129.8px] h-[129.8px] absolute !!m-[0 important] top-[126.6px] left-[140.1px] z-[5]"
+                      className="w-[129.8px] h-[129.8px] absolute !!m-[0 important] top-[126.6px] left-[140.1px] z-5"
                       alt=""
                       src="/Round-cube1.svg"
                     />
                     <img
-                      className="w-[129.8px] h-[129.8px] absolute !!m-[0 important] right-[184.9px] bottom-[92.7px] object-cover z-[6]"
+                      className="w-[129.8px] h-[129.8px] absolute !!m-[0 important] right-[184.9px] bottom-[92.7px] object-cover z-6"
                       alt=""
                       src="/Cube@2x.png"
                     />
-                    <Box className="flex items-start !pt-0 !pb-0 !pl-1 !pr-1">
-                      <Box className="flex items-end !pt-0 !pb-0 !pl-3.5 !pr-0 gap-[8.8px] mq800:flex-wrap">
-                        <Box className="h-[165.7px] w-[132.9px] flex flex-col items-start !pt-0 !pb-0 !pl-0 !pr-[11px] box-border">
+                    <Box className="flex items-start pt-0! pb-0! pl-1! pr-1!">
+                      <Box className="flex items-end pt-0! pb-0! pl-3.5! pr-0! gap-[8.8px] mq800:flex-wrap">
+                        <Box className="h-[165.7px] w-[132.9px] flex flex-col items-start pt-0! pb-0! pl-0! pr-[11px] box-border">
                           <Box className="flex items-start relative">
                             <Box className="h-[81.1px] w-[140.5px] !!m-[0 important] absolute bottom-[-11.4px] left-[-14.7px] flex flex-col items-start shrink-0">
                               <img
@@ -439,7 +439,7 @@ const Hero = ({ className = "" }: HeroType) => {
                                 src="/Vector1.svg"
                               />
                             </Box>
-                            <Box className="flex items-start z-[1] shrink-0">
+                            <Box className="flex items-start z-1 shrink-0">
                               <img
                                 className="h-[70px] w-[121.2px] rounded-[100px] object-contain"
                                 alt=""
@@ -448,16 +448,16 @@ const Hero = ({ className = "" }: HeroType) => {
                             </Box>
                           </Box>
                         </Box>
-                        <Box className="flex items-start z-[4]">
+                        <Box className="flex items-start z-4">
                           <img
                             className="h-[82px] w-[142px] rounded-[100px] object-contain"
                             alt=""
                             src="/Bubble-Tag@2x.png"
                           />
                         </Box>
-                        <Box className="flex flex-col items-start justify-end !pt-0 !pb-[9.3px] !pl-0 !pr-0">
+                        <Box className="flex flex-col items-start justify-end pt-0! pb-[9.3px]! pl-0! pr-0!">
                           <img
-                            className="w-[129.8px] h-[129.8px] relative z-[4]"
+                            className="w-[129.8px] h-[129.8px] relative z-4"
                             loading="lazy"
                             alt=""
                             src="/Round-cube1.svg"
@@ -468,26 +468,26 @@ const Hero = ({ className = "" }: HeroType) => {
                   </Box>
                 </Box>
                 <img
-                  className="h-[129.8px] w-[129.8px] absolute !!m-[0 important] right-[-65.2px] bottom-[-7.9px] z-[4] shrink-0"
+                  className="h-[129.8px] w-[129.8px] absolute !!m-[0 important] right-[-65.2px] bottom-[-7.9px] z-4 shrink-0"
                   alt=""
                   src="/Phone.svg"
                 />
                 <img
-                  className="h-[216.3px] w-[216.4px] relative z-[7] shrink-0"
+                  className="h-[216.3px] w-[216.4px] relative z-7 shrink-0"
                   alt=""
                   src="/Pad.svg"
                 />
               </Box>
             </section>
-            <Box className="absolute top-[55px] left-[0px] flex items-start gap-[20.5px] z-[8] mq800:flex-wrap">
+            <Box className="absolute top-[55px] left-0 flex items-start gap-[20.5px] z-8 mq800:flex-wrap">
               <img
                 className="h-[197px] w-[111px] relative"
                 alt=""
                 src="/Hero-Illustration-Part.svg"
               />
-              <Box className="flex flex-col items-start !pt-[91px] !pb-0 !pl-0 !pr-0">
+              <Box className="flex flex-col items-start pt-[91px] pb-0 pl-0 pr-0">
                 <Typography
-                  className="!m-0 w-[163px] h-6 relative inline-block mq450:text-base"
+                  className="m-0! w-[163px] h-6 relative inline-block mq450:text-base"
                   variant="inherit"
                   variantMapping={{ inherit: "h3" }}
                   sx={{ fontWeight: "400" }}
@@ -495,7 +495,7 @@ const Hero = ({ className = "" }: HeroType) => {
                   Uploading Survey
                 </Typography>
               </Box>
-              <Box className="flex flex-col items-start !pt-[106.5px] !pb-0 !pl-0 !pr-0">
+              <Box className="flex flex-col items-start pt-[106.5px] pb-0 pl-0 pr-0">
                 <img
                   className="w-[184px] h-[5.8px] relative object-contain"
                   alt=""
@@ -504,7 +504,7 @@ const Hero = ({ className = "" }: HeroType) => {
               </Box>
             </Box>
           </Box>
-          <Box className="flex flex-col items-start !pt-[356.6px] !pb-0 !pl-0 !pr-[9px] mq450:!pt-[232px] mq450:box-border">
+          <Box className="flex flex-col items-start pt-[356.6px]! pb-0! pl-0! pr-[9px]! mq450:pt-[232px]! mq450:box-border">
             <img
               className="w-[79px] h-[5.8px] relative object-contain"
               loading="lazy"
@@ -512,9 +512,9 @@ const Hero = ({ className = "" }: HeroType) => {
               src="/Hero-Illustration-Arrow@2x.png"
             />
           </Box>
-          <Box className="flex flex-col items-start !pt-[344px] !pb-0 !pl-0 !pr-[9px] mq450:!pt-56 mq450:box-border">
+          <Box className="flex flex-col items-start pt-[344px]! pb-0! pl-0! pr-[9px]! mq450:pt-56! mq450:box-border">
             <Typography
-              className="!m-0 w-[78px] h-6 relative inline-block mq450:text-base"
+              className="m-0! w-[78px] h-6 relative inline-block mq450:text-base"
               variant="inherit"
               variantMapping={{ inherit: "h3" }}
               sx={{ fontWeight: "400" }}
@@ -522,7 +522,7 @@ const Hero = ({ className = "" }: HeroType) => {
               Get Paid
             </Typography>
           </Box>
-          <Box className="flex flex-col items-start !pt-[251px] !pb-0 !pl-0 !pr-0 mq450:!pt-[163px] mq450:box-border">
+          <Box className="flex flex-col items-start pt-[251px]! pb-0! pl-0! pr-0! mq450:pt-[163px]! mq450:box-border">
             <img
               className="w-[204px] h-[197px] relative object-contain"
               loading="lazy"
@@ -533,10 +533,10 @@ const Hero = ({ className = "" }: HeroType) => {
         </Box>
         <section className="w-[1240px] flex items-end justify-between gap-5 text-left text-5xl text-background-color font-['SF_Pro']">
           <div className="relative leading-[64px] mq800:text-[38px] mq800:leading-[51px] mq450:text-[29px] mq450:leading-[38px]">
-            <Typography className="!m-0" variant="inherit">
+            <Typography className="m-0!" variant="inherit">
               Get Paid To Share
             </Typography>
-            <Typography className="!m-0" variant="inherit">
+            <Typography className="m-0!" variant="inherit">
               Your Opinions
             </Typography>
           </div>

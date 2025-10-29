@@ -44,7 +44,7 @@ const HowItWorksCard = ({
 
   return (
     <Box
-      className={`h-[275px] w-[397px] rounded-2xl bg-[#f1f1f1] overflow-hidden shrink-0 flex items-start justify-center !pt-[68px] !pb-[68px] !pl-5 !pr-5 box-border max-w-full text-left text-lg text-background-color font-['SF_Pro'] ${className}`}
+      className={`h-[275px] w-[397px] rounded-2xl bg-[#f1f1f1] overflow-hidden shrink-0 flex items-start justify-center pt-[68px]! pb-[68px]! pl-5! pr-5! box-border max-w-full text-left text-lg text-background-color font-['SF_Pro'] ${className}`}
       style={howItWorksCardStyle}
     >
       <Box className="w-[195px] flex flex-col items-start gap-4">

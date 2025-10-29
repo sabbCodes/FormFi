@@ -11,18 +11,10 @@ module.exports = {
       },
     },
     screens: {
-      mq450: {
-        raw: "screen and (max-width: 450px)",
-      },
-      mq800: {
-        raw: "screen and (min-width: 451px) and (max-width: 800px)",
-      },
-      mq1125: {
-        raw: "screen and (min-width: 801px) and (max-width: 1125px)",
-      },
-      mq1350: {
-        raw: "screen and (min-width: 1126px) and (max-width: 1350px)",
-      },
+      'sm': '450px',
+      'md': '800px',
+      'lg': '1125px',
+      'xl': '1350px',
     },
   },
   corePlugins: {

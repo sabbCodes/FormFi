@@ -9,11 +9,11 @@ export type FrameComponent1Type = {
 const FrameComponent1 = ({ className = "" }: FrameComponent1Type) => {
   return (
     <section
-      className={`self-stretch flex items-start justify-center !pt-0 !pb-0 !pl-5 !pr-5 box-border max-w-full text-center text-4xl text-[#000] font-['SF_Pro'] ${className}`}
+      className={`self-stretch flex items-start justify-center pt-0! pb-0! pl-5! pr-5! box-border max-w-full text-center text-4xl text-black font-['SF_Pro'] ${className}`}
     >
       <Box className="flex flex-col items-center gap-9 max-w-full mq800:gap-[18px]">
         <Typography
-          className="!m-0 self-stretch relative mq800:text-[29px] mq450:text-[22px]"
+          className="m-0! self-stretch relative mq800:text-[29px] mq450:text-[22px]"
           variant="inherit"
           variantMapping={{ inherit: "h2" }}
           sx={{ fontWeight: "500" }}

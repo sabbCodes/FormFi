@@ -8,7 +8,7 @@ export type FooterType = {
 const Footer = ({ className = "" }: FooterType) => {
   return (
     <footer
-      className={`self-stretch border-text-muted border-solid border-t-[0.3px] box-border flex items-center justify-between !pt-[35px] !pb-9 !pl-[100px] !pr-[100px] gap-5 max-w-full text-left text-xl text-background-color font-['SF_Pro'] mq1125:flex-wrap mq1125:justify-center mq1125:!pl-[50px] mq1125:!pr-[50px] mq1125:box-border mq800:gap-5 mq800:!pl-[25px] mq800:!pr-[25px] mq800:box-border ${className}`}
+      className={`self-stretch border-text-muted border-solid border-t-[0.3px] box-border flex items-center justify-between pt-[35px]! pb-9! pl-[100px]! pr-[100px]! gap-5 max-w-full text-left text-xl text-background-color font-['SF_Pro'] mq1125:flex-wrap mq1125:justify-center mq1125:pl-[50px]! mq1125:pr-[50px]! mq1125:box-border mq800:gap-5 mq800:pl-[25px]! mq800:pr-[25px]! mq800:box-border ${className}`}
     >
       <Box className="w-[372px] flex flex-col items-start gap-[21px] max-w-full">
         <img
@@ -18,7 +18,7 @@ const Footer = ({ className = "" }: FooterType) => {
           src="/Group-17-21@2x.png"
         />
         <Typography
-          className="!m-0 self-stretch relative mq450:text-base"
+          className="m-0! self-stretch relative mq450:text-base"
           variant="inherit"
           variantMapping={{ inherit: "h3" }}
           sx={{ fontWeight: "300" }}
@@ -53,7 +53,7 @@ const Footer = ({ className = "" }: FooterType) => {
             Still have questions?
           </div>
           <Button
-            className="!pt-2.5 !pb-2.5 !pl-[18px] !pr-[18px]"
+            className="pt-2.5! pb-2.5! pl-[18px]! pr-[18px]!"
             disableElevation
             variant="contained"
             sx={{

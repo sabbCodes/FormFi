@@ -45,7 +45,7 @@ const CommunityCard = ({
               Learn about the initiatives and more.
             </Typography>
           </div>
-          <div className="flex items-center justify-between w-full">
+          <div className="flex items-center justify-between w-[120%]">
             <Button
               disableElevation
               variant="contained"
